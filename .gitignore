@@ -1,0 +1,153 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+dist/
+*.egg-info/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# C/C++ compiled files
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.exe
+*.out
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+*.egg
+*.egg-info/
+.eggs/
+
+# WebAssembly / Emscripten
+*.wasm
+*_wasm.js
+*.wasm.map
+
+# Node.js / npm / Electron
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+.npm
+
+# Android
+*.iml
+.gradle/
+local.properties
+.idea/
+*.apk
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+.navigation/
+captures/
+.externalNativeBuild
+.cxx/
+
+# iOS / Xcode
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+Pods/
+*.framework
+
+# Capacitor
+.capacitor/
+android/build/
+ios/Pods/
+ios/App/Podfile.lock
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# Editor backups
+*.swp
+*.swo
+*~
+.*.sw[a-z]
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# IDE
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Testing
+coverage/
+.coverage
+htmlcov/
+
+# Documentation build
+docs/_build/
+docs/.doctrees/
+
+# Service Worker cache (for PWA testing)
+sw.js.map

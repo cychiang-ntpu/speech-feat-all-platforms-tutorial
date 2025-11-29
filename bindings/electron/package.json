@@ -1,0 +1,13 @@
+{
+  "name": "speechfeat-electron-demo",
+  "version": "0.2.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^30.0.0",
+    "ffi-napi": "^4.0.3",
+    "ref-napi": "^3.0.3"
+  }
+}

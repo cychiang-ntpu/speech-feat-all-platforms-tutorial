@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speechfeat"
+version = "0.2.0"
+description = "Cross-platform speech feature extraction library (RMS + MFCC/FBANK/Pitch core)"
+authors = [{name = "Your Name", email = "you@example.com"}]
+requires-python = ">=3.8"
+
+[tool.setuptools]
+packages = ["speechfeat"]
+
+[tool.setuptools.extension]
+"speechfeat._speechfeat" = { 
+  sources = [
+    "src/speechfeat_py.c",
+    "../../src/speechfeat.c",
+    "../../src/speechfeat_mfcc.c",
+    "../../src/speechfeat_pitch.c"
+  ],
+  include-dirs = ["../../include"]
+}

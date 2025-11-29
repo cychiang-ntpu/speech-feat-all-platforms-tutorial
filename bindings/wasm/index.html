@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>speechfeat WebAssembly Real-time RMS + Pitch Demo</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #111;
+        color: #eee;
+        padding: 20px;
+      }
+      #controls {
+        margin-bottom: 16px;
+      }
+      #startBtn {
+        padding: 8px 16px;
+        font-size: 16px;
+      }
+      #status {
+        margin-top: 8px;
+        font-size: 14px;
+      }
+      #canvas {
+        border: 1px solid #444;
+        background: #000;
+        display: block;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>speechfeat WebAssembly Real-time RMS + Pitch Demo</h1>
+
+    <div id="controls">
+      <button id="startBtn">Start microphone &amp; visualization</button>
+      <div id="status">Status: idle</div>
+      <div id="rmsValue">RMS: -</div>
+      <div id="pitchValue">Pitch: - Hz</div>
+    </div>
+
+    <canvas id="canvas" width="800" height="200"></canvas>
+
+    <script src="speechfeat_wasm.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
